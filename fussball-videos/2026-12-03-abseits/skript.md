@@ -1,0 +1,21 @@
+# Fußball erklärt #1 – Abseits (Regel 11)
+
+**Format:** TikTok, Hochformat 1080×1920, ca. 2:30 Min.
+**Aufhänger:** Abseits ist der Dauerstreit jedes Spieltags. Bei der WM 2026 half wieder die halbautomatische Abseitstechnik.
+
+| # | Sprechertext | Visuals |
+|---|---|---|
+| 1 | Stell dir vor: Dein Team schießt in der Nachspielzeit das Siegtor. Alle springen auf, Bier fliegt durch die Luft … und dann hebt der Linienrichter die Fahne. Abseits! Und die halbe Kneipe fragt sich: Warum eigentlich? | Rasen-Hintergrund, riesiger Text „ABSEITS?!“ zoomt rein, gelbe Fahne schwingt hoch. Clip-Idee: jubelnde Fans → stillstehende Fans. |
+| 2 | Keine Sorge. In den nächsten zwei Minuten wirst du zum Abseits-Profi. Das ist Regel Nummer elf im Regelbuch, und ganz ehrlich: die meistdiskutierte Regel im ganzen Fußball. | Einblendung „REGEL 11“ als Stempel, darunter „Fußball erklärt #1“. |
+| 3 | Die Grundidee ist eigentlich simpel. Kein Stürmer soll sich einfach vorne beim Torwart hinstellen und auf lange Bälle warten. Das wäre langweilig, und ziemlich unfair. | Grafik: Stürmer „parkt“ neben dem Torwart, rotes X darüber. |
+| 4 | Also: Ein Spieler steht im Abseits, wenn er in dem Moment, in dem sein Mitspieler den Ball spielt, näher an der gegnerischen Torlinie ist als der Ball und als der vorletzte Gegenspieler. Wichtig: der vorletzte! Der letzte ist nämlich meistens der Torwart. | Taktikbrett von oben: rote Angreifer, blaue Verteidiger, Torwart. Gelbe Abseitslinie am vorletzten Verteidiger; Stürmer dahinter leuchtet rot. Text „Vorletzter Gegenspieler“. |
+| 5 | Und jetzt der Trick, den viele vergessen: Entscheidend ist der Moment der Ballabgabe. Nicht, wo der Stürmer steht, wenn er den Ball annimmt. Läuft er erst nach dem Pass los, ist alles sauber. | Animation: Pass wird gespielt, Szene „friert ein“ (Blitz + „PASS!“), Stürmer startet erst danach → grüner Haken „KEIN ABSEITS“. |
+| 6 | Ein paar Ausnahmen gibt's auch. In der eigenen Hälfte kannst du nie im Abseits stehen. Bei Einwurf, Abstoß und Eckstoß gibt's überhaupt kein Abseits. Und gleiche Höhe? Ist kein Abseits. Im Zweifel für den Angreifer. | Checkliste ploppt Punkt für Punkt auf: „Eigene Hälfte“, „Einwurf“, „Abstoß“, „Eckstoß“, „Gleiche Höhe“ – jeweils mit grünem Haken. |
+| 7 | Und noch was: Im Abseits zu stehen ist gar nicht verboten. Strafbar wird's erst, wenn du aktiv ins Spiel eingreifst. Also wenn du den Ball spielst, einen Gegner störst, zum Beispiel dem Torwart die Sicht nimmst, oder dir sonst einen Vorteil verschaffst. | Drei Karten erscheinen: „Ball spielen“, „Gegner stören“, „Vorteil ziehen“. Clip-Idee: Stürmer steht vor dem Torwart und blockiert die Sicht. |
+| 8 | Welche Körperteile zählen eigentlich? Alles, womit man ein Tor erzielen darf. Kopf, Rumpf, Füße. Arme und Hände zählen nicht. Darum setzen sie die Linien beim Videobeweis immer an der Schulter oder an der Fußspitze an. | Spieler-Silhouette: Kopf, Rumpf, Beine leuchten grün, Arme grau mit „zählt nicht“. |
+| 9 | Und genau da wird's modern. Bei der WM 2026 hat wieder die halbautomatische Abseitstechnik mitgeholfen. Kameras unterm Stadiondach verfolgen jeden Spieler, und ein Sensor im Ball merkt auf die Millisekunde genau, wann gepasst wurde. Daraus entsteht diese 3D-Animation, die du im Fernsehen siehst. | Stadiondach-Grafik mit Kameras, Tracking-Punkte an Spielern, Ball mit Sensor-Wellen, Einblendung „Halbautomatische Abseitstechnik“. Clip-Idee: VAR-3D-Grafik aus einer TV-Übertragung (nur mit Rechten). |
+| 10 | Kleiner Fun Fact von neben dem Platz: Bei knappen Szenen lässt der Assistent an der Linie die Fahne absichtlich unten. Klingt komisch, ist aber clever. Pfeift man zu früh ab, ist die Torchance weg. Läuft das Spiel weiter, kann der VAR hinterher immer noch korrigieren. | Gelbe Fahne bleibt unten, Timer läuft, dann „VAR-Check“-Einblendung. Text „FUN FACT“. |
+| 11 | Also, merk dir drei Dinge: Moment der Ballabgabe, vorletzter Gegenspieler, aktiv eingreifen. Damit gewinnst du ab jetzt jede Abseits-Diskussion. Morgen kommt die nächste Regel. Folg mir, damit du sie nicht verpasst. Ciao! | Zusammenfassung mit drei Häkchen, dann „Morgen: Handspiel“ und „Folgen“-Button. |
+
+**Hashtags:** #fussball #abseits #fußballregeln #var #schiedsrichter #fussballerklärt #tiktokfussball
+**Caption-Vorschlag:** Abseits in 2 Minuten – jetzt verstehst du's wirklich ⚽🚩
