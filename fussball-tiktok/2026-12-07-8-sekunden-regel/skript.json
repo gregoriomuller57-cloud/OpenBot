@@ -1,0 +1,13 @@
+[
+ {"t":"hook","title":"Ecke – weil der Torwart\nzu lange gewartet hat?!","say":"Stell dir vor: Dein Torwart hält den Ball fest, ganz entspannt … und plötzlich pfeift der Schiri – Ecke für den Gegner! Kein Witz. Das gibt's wirklich."},
+ {"t":"intro","title":"Die 8-Sekunden-Regel","say":"Heute geht's um eine der neuesten Regeln im Fußball: die 8-Sekunden-Regel für Torhüter. Seit Sommer 2025 gilt sie weltweit – bei der WM 2026 hat man sie auch schon gesehen."},
+ {"t":"old","title":"Früher: 6 Sekunden","say":"Okay, kurz zurück. Eigentlich gab's schon vorher eine Regel: Der Torwart durfte den Ball nur sechs Sekunden in der Hand halten. Hat sich nur keiner dran gehalten. Torhüter haben fünfzehn, zwanzig Sekunden getrödelt – vor allem, wenn ihr Team geführt hat."},
+ {"t":"old2","title":"Strafe: indirekter Freistoß","say":"Und die Strafe war ein indirekter Freistoß im Strafraum. Total chaotisch, alle stehen auf der Linie. Darum haben die Schiris das praktisch nie gepfiffen."},
+ {"t":"new","title":"Jetzt: 8 Sekunden","say":"Also neue Regel: Der Torwart hat jetzt acht Sekunden. Klingt erst mal nach mehr Zeit. Der Trick ist aber die Strafe."},
+ {"t":"count","title":"Der Countdown","say":"Sobald der Torwart den Ball sicher kontrolliert, fängt der Schiri an zu zählen. Bei den letzten fünf Sekunden zeigt er das sogar mit der Hand an – fünf, vier, drei, zwei, eins. Für alle sichtbar."},
+ {"t":"corner","title":"Strafe: ECKSTOSS","say":"Und wenn er den Ball dann immer noch hat? Ecke für den Gegner! Und eine Ecke ist richtig gefährlich – da will kein Torwart freiwillig hin."},
+ {"t":"why","title":"Warum das Ganze?","say":"Warum macht man das? Ganz einfach: gegen Zeitschinden. Mehr echte Spielzeit, weniger Rumstehen. Und weil die Strafe jetzt klar und fair ist, pfeifen die Schiris sie auch wirklich."},
+ {"t":"tip","title":"Wann zählt es NICHT?","say":"Kleiner Profi-Tipp: Die Zeit läuft nicht, wenn der Torwart gerade auf dem Boden liegt oder von Gegnern bedrängt wird. Erst wenn er den Ball wirklich ruhig in den Händen hat, tickt die Uhr."},
+ {"t":"summary","title":"Merke dir","say":"Also nochmal kurz: Acht Sekunden halten, dann muss der Ball weg. Sonst gibt's Ecke für den Gegner."},
+ {"t":"outro","title":"Morgen: neue Regel!","say":"Hättest du's gewusst? Schreib's in die Kommentare! Und folg mir – morgen gibt's die nächste Regel. Bis dann!"}
+]
