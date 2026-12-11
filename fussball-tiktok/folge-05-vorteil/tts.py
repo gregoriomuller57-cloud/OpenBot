@@ -1,0 +1,108 @@
+"""Erzeugt die Sprachspuren mit Piper (neuronale Stimme "Thorsten", CC0).
+Neu ab Folge 05 (noch menschlicher als Folge 04):
+- Betonung: Wörter in *Sternchen* werden langsamer, etwas höher und lauter gesprochen – wie ein Mensch, der etwas hervorhebt.
+- Satzmelodie: Aussagesätze fallen zum Ende hin leicht ab, Fragen gehen nach oben.
+- Atmer: vor längeren Sätzen ein leiser, kurzer Einatmer (aus gefiltertem Rauschen erzeugt).
+- Alles aus Folge 04 bleibt: Phrasen an Kommas, Denkpausen, wechselndes Tempo, warmer Klang, kleiner Raum.
+Aufruf: python3.13 tts.py <arbeitsordner> <pfad/zu/de-thorsten-low.onnx>
+"""
+import array, json, math, random, re, subprocess, sys, wave
+sys.path.insert(0, ".")
+from piper import PiperVoice, SynthesisConfig
+from segments import SEGMENTS
+S, model = sys.argv[1], sys.argv[2]
+random.seed(5)
+voice = PiperVoice.load(model)
+# neuere espeak-Daten liefern "ç" (ich-Laut) zerlegt als "c" + Cedille; die Stimme kennt nur das fertige "ç"
+_ph = voice.phonemize
+def _fix(text):
+    out = []
+    for sent in _ph(text):
+        res = []
+        for p in sent:
+            if p == "̧" and res and res[-1] == "c": res[-1] = "ç"
+            elif p in voice.config.phoneme_id_map: res.append(p)
+        out.append(res)
+    return out
+voice.phonemize = _fix
+rate = voice.config.sample_rate
+
+def sentences(txt):
+    return [s.strip() for s in re.split(r"(?<=[.!?:])\s+", txt) if s.strip()]
+
+def phrases(sent):
+    parts = [p.strip() for p in re.split(r"(?<=,)\s+", sent) if p.strip()]
+    out = []
+    for p in parts:
+        if out and len(out[-1].replace("*", "").split()) < 3: out[-1] += " " + p
+        else: out.append(p)
+    return out
+
+def pieces(phrase):
+    """Teilt eine Phrase in (Text, betont?) – betonte Wörter werden einzeln gesprochen."""
+    out = []
+    for k, part in enumerate(re.split(r"\*([^*]+)\*", phrase)):
+        part = part.strip()
+        if part: out.append((part, k % 2 == 1))
+    return out
+
+def silence(sec): return b"\x00\x00" * int(rate * sec)
+
+def breath(sec):
+    """Leiser Einatmer: rosa-ähnliches Rauschen mit Hüllkurve, später durch Bandpass gefiltert."""
+    n, out, last = int(rate * sec), array.array("h"), 0.0
+    for i in range(n):
+        last = 0.85 * last + 0.15 * random.uniform(-1, 1)
+        env = math.sin(math.pi * i / n) ** 1.6
+        out.append(int(last * env * 1100))
+    return out.tobytes()
+
+def synth(text, ls, ns):
+    cfg = SynthesisConfig(length_scale=ls, noise_scale=ns, noise_w_scale=0.9)
+    return b"".join(c.audio_int16_bytes for c in voice.synthesize(text, syn_config=cfg))
+
+def shape(pcm, factor, gain, tmp, af_extra=""):
+    """Tonhöhe um factor verschieben (Länge bleibt), Lautstärke anpassen."""
+    with wave.open(tmp + ".in.wav", "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(rate); wf.writeframes(pcm)
+    af = f"asetrate={int(rate * factor)},aresample={rate},atempo={1 / factor:.5f},volume={gain:.3f}"
+    if af_extra: af += "," + af_extra
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp + ".in.wav", "-af", af,
+                    "-ac", "1", "-f", "s16le", tmp + ".out.raw"], check=True)
+    return open(tmp + ".out.raw", "rb").read()
+
+durs = []
+for i, (_, _, txt) in enumerate(SEGMENTS):
+    raw, out = f"{S}/raw{i:02d}.wav", f"{S}/seg{i:02d}.wav"
+    pcm = b""
+    for s in sentences(txt):
+        ask, plain = s.endswith("?"), s.replace("*", "")
+        if len(plain.split()) >= 9 and random.random() < 0.75:          # Atmer vor längeren Sätzen
+            pcm += shape(breath(random.uniform(0.28, 0.38)), 1.0, 1.0, f"{S}/br", "bandpass=f=1800:width_type=h:w=2600")
+            pcm += silence(0.05)
+        ph = phrases(s)
+        for k, p in enumerate(ph):
+            last = k == len(ph) - 1
+            base_ls = random.uniform(0.86, 0.92) if s.endswith(("?", "!")) else random.uniform(0.89, 0.96)
+            base_f = random.uniform(0.985, 1.02)
+            if last and not ask: base_f -= 0.018                          # Aussage: Melodie fällt am Ende
+            if last and ask: base_f += 0.03                               # Frage: geht nach oben
+            for txtp, emph in pieces(p):
+                ls = base_ls + (0.04 if last else 0) + (0.14 if emph else 0)
+                audio = synth(txtp, ls, random.uniform(0.62, 0.78))
+                f = base_f + (0.045 if emph else 0)
+                pcm += shape(audio, f, 1.18 if emph else 1.0, f"{S}/ph")
+                if emph: pcm += silence(0.06)
+            if not last: pcm += silence(random.uniform(0.08, 0.15))
+        pcm += silence(random.uniform(0.33, 0.46) if ask else random.uniform(0.2, 0.32))
+    with wave.open(raw, "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(rate); wf.writeframes(pcm)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
+        "highpass=f=70,equalizer=f=150:t=q:w=1:g=3.5,equalizer=f=3000:t=q:w=1.4:g=2,equalizer=f=7000:t=q:w=1:g=-2.5,"
+        "acompressor=threshold=-20dB:ratio=2.5:attack=5:release=90,"
+        "aecho=0.9:0.85:24|41:0.1|0.06,aresample=44100,apad=pad_dur=0.2",
+        "-ac", "1", out], check=True)
+    durs.append(float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
+        "format=duration", "-of", "csv=p=0", out])))
+json.dump(durs, open(f"{S}/durs.json", "w"))
+print([round(d, 1) for d in durs], round(sum(durs), 1))
