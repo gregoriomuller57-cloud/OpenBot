@@ -7,6 +7,7 @@ Ab Folge 03: Satz für Satz gesprochen, wechselndes Tempo, Atempausen und Raumkl
 Ab Folge 04: zusätzlich Sprechphrasen an Kommas mit Denkpausen, leicht wechselnde Tonhöhe je Phrase, ruhigeres Satzende – siehe folge-04-elfmeter/tts.py.
 Ab Folge 05: Betonung einzelner Wörter (*Sternchen* im Skript), fallende Satzmelodie bei Aussagen, steigende bei Fragen, leise Atmer vor längeren Sätzen – siehe folge-05-vorteil/tts.py.
 Ab Folge 06: „…“ im Skript erzeugt eine hörbare Denkpause; Stimmmodell de-thorsten-low von den GitHub-Releases von rhasspy/piper (v0.0.2), da huggingface.co hier gesperrt ist – siehe folge-06-var/tts.py.
+Ab Folge 07: Satzende gedehnt (letztes Wort langsamer und tiefer), Stimmung je Szene (Einstieg lebhafter, Zusammenfassung ruhiger), kurze Einwürfe („Okay“, „Hä?“) locker und ohne Pause – siehe folge-07-freistoss/tts.py. Online-Stimmen (Microsoft Edge TTS, huggingface) sind aus dieser Umgebung gesperrt.
 
 ## Erledigt
 - ~~Abseits (Regel 11)~~ – Folge 01, 20.11.2026 → folge-01-abseits/
@@ -16,29 +17,29 @@ Ab Folge 06: „…“ im Skript erzeugt eine hörbare Denkpause; Stimmmodell de
 - ~~Elfmeter – Ablauf, Torwart auf der Linie, Nachschuss, doppelte Berührung (Regel 14)~~ – Folge 04, 08.12.2026 → folge-04-elfmeter/
 - ~~Vorteil – warum der Schiri manchmal weiterlaufen lässt (Regel 5)~~ – Folge 05, 11.12.2026 → folge-05-vorteil/
 - ~~VAR – wann der Videoassistent eingreifen darf~~ – Folge 06, 14.12.2026 → folge-06-var/
+- ~~Direkter vs. indirekter Freistoß (Regel 13)~~ – Folge 07, 15.12.2026 → folge-07-freistoss/ (inkl. Neben dem Platz: Freistoß-Spray)
 
 ## Offen (Reihenfolge = nächste Folgen)
-1. Direkter vs. indirekter Freistoß (Regel 13)
-2. Rückpassregel – wann der Torwart den Ball nicht aufnehmen darf (Regel 12)
-3. Einwurf – was ein falscher Einwurf ist (Regel 15)
-4. Abstoß und Eckstoß (Regeln 16 und 17)
-5. Nachspielzeit – wie sie berechnet wird (Regel 7)
-6. Auswechslungen – fünf Wechsel, drei Gelegenheiten, Gehirnerschütterungs-Wechsel (Regel 3)
-7. Torlinientechnik – wann ist der Ball wirklich drin? (Regel 10)
-8. Elfmeterschießen – Ablauf und Reihenfolge (Regel 10)
-9. Die Mauer – 9,15 Meter und keine Angreifer in der Mauer (Regel 13)
-10. Schiedsrichtersignale – was die Gesten bedeuten (Regel 5)
-11. Neben dem Platz: Die Coaching-Zone und Karten für Trainer
-12. Neben dem Platz: Transferfenster und Ablösesummen
-13. Neben dem Platz: Financial Fair Play
-14. Neben dem Platz: Die 50+1-Regel im deutschen Fußball
-15. Neben dem Platz: Wie die UEFA-Fünfjahreswertung funktioniert
-16. Die Spielfeld-Maße und Markierungen (Regel 1)
-17. Der Ball – Größe, Gewicht, Druck (Regel 2)
-18. Ausrüstung – Schienbeinschoner, Schmuck, Trikotfarben (Regel 4)
-19. Schiedsrichter-Team – Assistenten, vierter Offizieller (Regel 6)
-20. Anstoß und Schiedsrichterball (Regel 8)
-21. Ball im und aus dem Spiel (Regel 9)
-22. Neben dem Platz: Die Taktik-Formationen (4-4-2, 4-3-3 …)
-23. Neben dem Platz: Leihgeschäfte und Kaufoptionen
-24. Neben dem Platz: Wie der Spielplan einer Liga entsteht
+1. Rückpassregel – wann der Torwart den Ball nicht aufnehmen darf (Regel 12)
+2. Einwurf – was ein falscher Einwurf ist (Regel 15)
+3. Abstoß und Eckstoß (Regeln 16 und 17)
+4. Nachspielzeit – wie sie berechnet wird (Regel 7)
+5. Auswechslungen – fünf Wechsel, drei Gelegenheiten, Gehirnerschütterungs-Wechsel (Regel 3)
+6. Torlinientechnik – wann ist der Ball wirklich drin? (Regel 10)
+7. Elfmeterschießen – Ablauf und Reihenfolge (Regel 10)
+8. Die Mauer – 9,15 Meter und keine Angreifer in der Mauer (Regel 13)
+9. Schiedsrichtersignale – was die Gesten bedeuten (Regel 5)
+10. Neben dem Platz: Die Coaching-Zone und Karten für Trainer
+11. Neben dem Platz: Transferfenster und Ablösesummen
+12. Neben dem Platz: Financial Fair Play
+13. Neben dem Platz: Die 50+1-Regel im deutschen Fußball
+14. Neben dem Platz: Wie die UEFA-Fünfjahreswertung funktioniert
+15. Die Spielfeld-Maße und Markierungen (Regel 1)
+16. Der Ball – Größe, Gewicht, Druck (Regel 2)
+17. Ausrüstung – Schienbeinschoner, Schmuck, Trikotfarben (Regel 4)
+18. Schiedsrichter-Team – Assistenten, vierter Offizieller (Regel 6)
+19. Anstoß und Schiedsrichterball (Regel 8)
+20. Ball im und aus dem Spiel (Regel 9)
+21. Neben dem Platz: Die Taktik-Formationen (4-4-2, 4-3-3 …)
+22. Neben dem Platz: Leihgeschäfte und Kaufoptionen
+23. Neben dem Platz: Wie der Spielplan einer Liga entsteht
