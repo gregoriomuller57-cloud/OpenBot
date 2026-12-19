@@ -8,6 +8,7 @@ Ab Folge 04: zusätzlich Sprechphrasen an Kommas mit Denkpausen, leicht wechseln
 Ab Folge 05: Betonung einzelner Wörter (*Sternchen* im Skript), fallende Satzmelodie bei Aussagen, steigende bei Fragen, leise Atmer vor längeren Sätzen – siehe folge-05-vorteil/tts.py.
 Ab Folge 06: „…“ im Skript erzeugt eine hörbare Denkpause; Stimmmodell de-thorsten-low von den GitHub-Releases von rhasspy/piper (v0.0.2), da huggingface.co hier gesperrt ist – siehe folge-06-var/tts.py.
 Ab Folge 07: Satzende gedehnt (letztes Wort langsamer und tiefer), Stimmung je Szene (Einstieg lebhafter, Zusammenfassung ruhiger), kurze Einwürfe („Okay“, „Hä?“) locker und ohne Pause – siehe folge-07-freistoss/tts.py. Online-Stimmen (Microsoft Edge TTS, huggingface) sind aus dieser Umgebung gesperrt.
+Ab Folge 08: weiche Ein-/Ausblendung jedes Sprechstücks (keine Klicks), Lautstärke-Bogen im Satz (Anfang kräftiger, Ende leiser), „Lächeln“ (mehr Höhen) in Einstieg und Abschluss, wärmerer Klang in den Erklärteilen – siehe folge-08-rueckpass/tts.py.
 
 ## Erledigt
 - ~~Abseits (Regel 11)~~ – Folge 01, 20.11.2026 → folge-01-abseits/
@@ -18,28 +19,28 @@ Ab Folge 07: Satzende gedehnt (letztes Wort langsamer und tiefer), Stimmung je S
 - ~~Vorteil – warum der Schiri manchmal weiterlaufen lässt (Regel 5)~~ – Folge 05, 11.12.2026 → folge-05-vorteil/
 - ~~VAR – wann der Videoassistent eingreifen darf~~ – Folge 06, 14.12.2026 → folge-06-var/
 - ~~Direkter vs. indirekter Freistoß (Regel 13)~~ – Folge 07, 15.12.2026 → folge-07-freistoss/ (inkl. Neben dem Platz: Freistoß-Spray)
+- ~~Rückpassregel – wann der Torwart den Ball nicht aufnehmen darf (Regel 12)~~ – Folge 08, 19.12.2026 → folge-08-rueckpass/ (inkl. Neben dem Platz: warum es die Regel seit 1992 gibt, der mitspielende Torwart)
 
 ## Offen (Reihenfolge = nächste Folgen)
-1. Rückpassregel – wann der Torwart den Ball nicht aufnehmen darf (Regel 12)
-2. Einwurf – was ein falscher Einwurf ist (Regel 15)
-3. Abstoß und Eckstoß (Regeln 16 und 17)
-4. Nachspielzeit – wie sie berechnet wird (Regel 7)
-5. Auswechslungen – fünf Wechsel, drei Gelegenheiten, Gehirnerschütterungs-Wechsel (Regel 3)
-6. Torlinientechnik – wann ist der Ball wirklich drin? (Regel 10)
-7. Elfmeterschießen – Ablauf und Reihenfolge (Regel 10)
-8. Die Mauer – 9,15 Meter und keine Angreifer in der Mauer (Regel 13)
-9. Schiedsrichtersignale – was die Gesten bedeuten (Regel 5)
-10. Neben dem Platz: Die Coaching-Zone und Karten für Trainer
-11. Neben dem Platz: Transferfenster und Ablösesummen
-12. Neben dem Platz: Financial Fair Play
-13. Neben dem Platz: Die 50+1-Regel im deutschen Fußball
-14. Neben dem Platz: Wie die UEFA-Fünfjahreswertung funktioniert
-15. Die Spielfeld-Maße und Markierungen (Regel 1)
-16. Der Ball – Größe, Gewicht, Druck (Regel 2)
-17. Ausrüstung – Schienbeinschoner, Schmuck, Trikotfarben (Regel 4)
-18. Schiedsrichter-Team – Assistenten, vierter Offizieller (Regel 6)
-19. Anstoß und Schiedsrichterball (Regel 8)
-20. Ball im und aus dem Spiel (Regel 9)
-21. Neben dem Platz: Die Taktik-Formationen (4-4-2, 4-3-3 …)
-22. Neben dem Platz: Leihgeschäfte und Kaufoptionen
-23. Neben dem Platz: Wie der Spielplan einer Liga entsteht
+1. Einwurf – was ein falscher Einwurf ist (Regel 15)
+2. Abstoß und Eckstoß (Regeln 16 und 17)
+3. Nachspielzeit – wie sie berechnet wird (Regel 7)
+4. Auswechslungen – fünf Wechsel, drei Gelegenheiten, Gehirnerschütterungs-Wechsel (Regel 3)
+5. Torlinientechnik – wann ist der Ball wirklich drin? (Regel 10)
+6. Elfmeterschießen – Ablauf und Reihenfolge (Regel 10)
+7. Die Mauer – 9,15 Meter und keine Angreifer in der Mauer (Regel 13)
+8. Schiedsrichtersignale – was die Gesten bedeuten (Regel 5)
+9. Neben dem Platz: Die Coaching-Zone und Karten für Trainer
+10. Neben dem Platz: Transferfenster und Ablösesummen
+11. Neben dem Platz: Financial Fair Play
+12. Neben dem Platz: Die 50+1-Regel im deutschen Fußball
+13. Neben dem Platz: Wie die UEFA-Fünfjahreswertung funktioniert
+14. Die Spielfeld-Maße und Markierungen (Regel 1)
+15. Der Ball – Größe, Gewicht, Druck (Regel 2)
+16. Ausrüstung – Schienbeinschoner, Schmuck, Trikotfarben (Regel 4)
+17. Schiedsrichter-Team – Assistenten, vierter Offizieller (Regel 6)
+18. Anstoß und Schiedsrichterball (Regel 8)
+19. Ball im und aus dem Spiel (Regel 9)
+20. Neben dem Platz: Die Taktik-Formationen (4-4-2, 4-3-3 …)
+21. Neben dem Platz: Leihgeschäfte und Kaufoptionen
+22. Neben dem Platz: Wie der Spielplan einer Liga entsteht
