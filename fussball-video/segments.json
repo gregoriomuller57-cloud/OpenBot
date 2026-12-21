@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hook",
+  "title": "FOUL –\nUND KEIN PFIFF?!",
+  "sub": "Heute: Die Vorteilsregel",
+  "viz": "title",
+  "text": "Stell dir vor: Foul an der Mittellinie. Der Schiri pfeift … nicht. Das ganze Stadion schreit. Aber warte mal, genau das war richtig! Heute geht's um eine Regel, die fast jeder sieht, aber kaum einer wirklich kennt: die Vorteilsregel."
+ },
+ {
+  "id": "was",
+  "title": "REGEL 5",
+  "sub": "Der Schiri darf laufen lassen,\nwenn die gefoulte Mannschaft\ndavon profitiert.",
+  "viz": "book",
+  "text": "Also, was ist das überhaupt? In Regel 5 steht sinngemäß: Der Schiedsrichter darf das Spiel weiterlaufen lassen, wenn die Mannschaft, gegen die gefoult wurde, davon profitiert. Klingt komisch, ist aber logisch. Ein Pfiff würde nämlich genau die Falschen bestrafen."
+ },
+ {
+  "id": "beispiel",
+  "title": "BEISPIEL",
+  "sub": "Freistoß … oder Torchance?",
+  "viz": "pitch",
+  "text": "Ein Beispiel. Dein Mittelfeldspieler wird am Trikot gezogen, stolpert, aber spielt den Ball trotzdem noch steil auf den Stürmer. Und der ist frei durch! Würde der Schiri jetzt pfeifen, gäbe es nur einen Freistoß in der eigenen Hälfte. Lässt er laufen, gibt's vielleicht ein Tor. Was ist dir lieber? Eben."
+ },
+ {
+  "id": "zeichen",
+  "title": "DAS ZEICHEN",
+  "sub": "Beide Arme nach vorne:\n„Weiter, weiter!“",
+  "viz": "ref",
+  "text": "Woran erkennst du den Vorteil? Der Schiri streckt beide Arme nach vorne, so als würde er sagen: weiter, weiter! Oft ruft er dazu laut: Vorteil! oder: Weiterspielen!"
+ },
+ {
+  "id": "sekunden",
+  "title": "DIE 3-SEKUNDEN-FAUSTREGEL",
+  "sub": "Kommt der Vorteil nicht?\nDann gibt's doch noch Freistoß.",
+  "viz": "timer",
+  "text": "Und jetzt kommt der Teil, den viele nicht wissen. Der Vorteil ist nicht endgültig! Wenn er nicht innerhalb von ein paar Sekunden wirklich eintritt, also wenn der Ball direkt wieder weg ist, dann darf der Schiri zurück zum ursprünglichen Foul und doch noch Freistoß geben. Als Faustregel gelten so zwei bis drei Sekunden."
+ },
+ {
+  "id": "karten",
+  "title": "UND DIE KARTE?",
+  "sub": "Gelb wird nachgezeigt –\nbeim nächsten Spielstopp.",
+  "viz": "cards",
+  "text": "Ganz wichtig: Vorteil heißt nicht, dass das Foul vergessen ist. War das eine gelbe Karte wert, dann zeigt der Schiri sie beim nächsten Spielstopp nach. Und bei richtig groben Fouls, also Tätlichkeit oder brutalem Einsteigen, soll er eigentlich gar keinen Vorteil geben. Außer, es gibt gerade eine klare Torchance."
+ },
+ {
+  "id": "bonus",
+  "title": "SCHON GEWUSST?",
+  "sub": "Im Strafraum wird selten\nVorteil gegeben –\nder Elfmeter ist meist besser.",
+  "viz": "box",
+  "text": "Noch ein kleiner Bonus für dich. Im Strafraum wird eher selten Vorteil gegeben. Warum? Ganz einfach: Ein Elfmeter ist meistens die viel bessere Chance als ein halber Schuss unter Druck. Und noch was: Vorteil gibt es nur, wenn wirklich ein Vergehen passiert ist. Wenn der Ball im Aus ist, gibt es nichts laufen zu lassen. Da ist einfach Schluss."
+ },
+ {
+  "id": "outro",
+  "title": "ERST ARME CHECKEN,\nDANN MECKERN!",
+  "sub": "Morgen: die nächste Regel",
+  "viz": "outro",
+  "text": "Also, wenn der Schiri das nächste Mal nicht pfeift: Erst auf die Arme schauen, dann meckern. Morgen gibt's die nächste Regel. Folg mir, damit du sie nicht verpasst. Und schreib mir in die Kommentare: Welche Regel soll ich als Nächstes erklären?"
+ }
+]
