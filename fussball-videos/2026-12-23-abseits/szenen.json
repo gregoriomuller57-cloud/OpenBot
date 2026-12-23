@@ -1,0 +1,48 @@
+{
+  "titel": "ABSEITS",
+  "untertitel": "in 2 Minuten erklärt",
+  "szenen": [
+    {"grafik": "hook", "label": "Heute: Abseits", "text": [
+      "Hand aufs Herz: Wer hat beim Abseits schon mal einfach nur genickt, obwohl er keine Ahnung hatte?",
+      "Kein Stress. In den nächsten zwei Minuten verstehst du's. Versprochen."
+    ]},
+    {"grafik": "grundregel", "label": "Die Grundregel", "text": [
+      "Also, die Grundidee ist simpel.",
+      "Ein Stürmer soll nicht einfach vorne beim Torwart rumlungern und auf den langen Ball warten.",
+      "Deshalb gilt: Wenn der Ball gespielt wird, muss zwischen dir und der Torlinie mindestens noch ein zweiter Gegenspieler stehen. Der Torwart zählt da meistens schon als einer."
+    ]},
+    {"grafik": "moment", "label": "Der Moment zählt", "text": [
+      "Und jetzt kommt der wichtigste Punkt, den viele falsch machen.",
+      "Entscheidend ist nicht, wo du den Ball annimmst. Entscheidend ist der Moment, in dem dein Mitspieler den Ball spielt.",
+      "Stehst du in dem Augenblick richtig, darfst du danach so weit nach vorne sprinten, wie du willst."
+    ]},
+    {"grafik": "gleichehoehe", "label": "Gleiche Höhe = kein Abseits", "text": [
+      "Und gleiche Höhe? Gleiche Höhe ist kein Abseits.",
+      "Gemessen wird übrigens mit allem, womit du ein Tor schießen darfst. Also Kopf, Körper, Füße.",
+      "Die Arme zählen nicht. Wenn nur deine Hand vorne ist, ist alles gut."
+    ]},
+    {"grafik": "ausnahmen", "label": "Hier gibt's KEIN Abseits", "text": [
+      "Dann gibt es ein paar Ausnahmen, die solltest du kennen.",
+      "In deiner eigenen Hälfte kannst du nie im Abseits stehen.",
+      "Und bei Einwurf, Eckstoß und Abstoß gibt es auch kein Abseits."
+    ]},
+    {"grafik": "aktiv", "label": "Position ≠ Vergehen", "text": [
+      "Jetzt wird's spannend. Nur im Abseits zu stehen, ist noch gar nicht verboten.",
+      "Gepfiffen wird erst, wenn du aktiv ins Spiel eingreifst.",
+      "Also wenn du den Ball spielst, wenn du dem Torwart die Sicht nimmst, oder wenn du von einem Abpraller vom Pfosten profitierst.",
+      "Stehst du nur im Abseits und hast mit der Szene nichts zu tun, läuft das Spiel einfach weiter."
+    ]},
+    {"grafik": "technik", "label": "Aktuell: Abseits per Computer", "text": [
+      "Und was ist gerade das große Thema? Die Technik.",
+      "Bei großen Turnieren und in der Champions League messen Kameras inzwischen die Körperpunkte der Spieler, und der Computer zieht die Linie automatisch.",
+      "Das geht schneller als früher. Aber manchmal entscheidet halt eine Fußspitze, und dann diskutiert das ganze Stadion."
+    ]},
+    {"grafik": "strafe", "label": "Und dann?", "text": [
+      "Wird Abseits gepfiffen, gibt es einen indirekten Freistoß für die andere Mannschaft, genau dort, wo das Vergehen war."
+    ]},
+    {"grafik": "outro", "label": "Morgen: Handspiel", "text": [
+      "So, jetzt kannst du beim nächsten Spiel mitreden.",
+      "Morgen geht's ums Handspiel. Wann ist Hand wirklich Hand? Folg mir, damit du's nicht verpasst. Bis morgen!"
+    ]}
+  ]
+}
