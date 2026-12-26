@@ -1,0 +1,99 @@
+{
+  "file": "abseits_tiktok.mp4",
+  "topic": "ABSEITS",
+  "number": 1,
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "BOXING DAY SPECIAL",
+      "big": "ABSEITS",
+      "small": "in 2 Minuten erklärt",
+      "say": "Frohe Weihnachten, und willkommen zum Boxing Day! In England rollt heute der Ball, Spiel nach Spiel. Und ich wette mit dir: Irgendwo wird heute wieder ein Tor aberkannt, und alle schreien: Das war doch nie Abseits! Also, lass uns das heute ein für alle Mal klären. Abseits, in zwei Minuten."
+    },
+    {
+      "type": "pitch",
+      "mode": "offside",
+      "say": "Fangen wir mit der Grundregel an. Ein Spieler steht im Abseits, wenn er in der gegnerischen Hälfte ist, und näher an der Torlinie als der Ball, und als der vorletzte Gegenspieler. Und ganz wichtig: Es zählt der Moment, in dem dein Mitspieler den Ball spielt. Nicht der Moment, in dem du ihn annimmst."
+    },
+    {
+      "type": "pitch",
+      "mode": "level",
+      "say": "Moment, vorletzter Gegenspieler? Ja, genau. Meistens ist der Letzte der Torwart. Also brauchst du noch einen Feldspieler, der auf deiner Höhe oder hinter dir steht. Und gleiche Höhe heißt: kein Abseits. Gleich ist gut für den Stürmer."
+    },
+    {
+      "type": "body",
+      "say": "Jetzt wird's knifflig. Welche Körperteile zählen? Alles, womit du ein Tor erzielen darfst. Also Kopf, Brust, Füße, sogar die Schulter. Die Arme und Hände zählen nicht. Die Grenze ist unten an der Achsel. Deshalb siehst du im Fernsehen manchmal Linien, bei denen es um eine Fußspitze geht."
+    },
+    {
+      "type": "cards",
+      "title": "STRAFBAR NUR, WENN DU …",
+      "items": [
+        {
+          "icon": "1",
+          "text": "den Ball spielst oder berührst"
+        },
+        {
+          "icon": "2",
+          "text": "einen Gegner störst, z. B. Sicht nimmst"
+        },
+        {
+          "icon": "3",
+          "text": "einen Vorteil ziehst, z. B. Abpraller"
+        }
+      ],
+      "say": "Und jetzt der Teil, den viele nicht wissen: Im Abseits stehen ist noch gar nicht verboten! Bestraft wird es erst, wenn du aktiv wirst. Also, wenn du den Ball spielst. Wenn du einen Gegner störst, zum Beispiel dem Torwart die Sicht nimmst. Oder wenn du aus deiner Position einen Vorteil ziehst, etwa bei einem Abpraller vom Pfosten."
+    },
+    {
+      "type": "cards",
+      "title": "HIER GIBT'S KEIN ABSEITS",
+      "items": [
+        {
+          "icon": "✗",
+          "ok": false,
+          "text": "Einwurf"
+        },
+        {
+          "icon": "✗",
+          "ok": false,
+          "text": "Eckstoß"
+        },
+        {
+          "icon": "✗",
+          "ok": false,
+          "text": "Abstoß"
+        },
+        {
+          "icon": "✗",
+          "ok": false,
+          "text": "in der eigenen Hälfte"
+        },
+        {
+          "icon": "✗",
+          "ok": false,
+          "text": "Gegner spielt Ball absichtlich"
+        }
+      ],
+      "say": "Es gibt auch Situationen, in denen es gar kein Abseits gibt. Bei Einwurf, Eckstoß und Abstoß. In deiner eigenen Hälfte auch nicht. Und spielt ein Gegner den Ball absichtlich, zum Beispiel ein verunglückter Rückpass, dann ist das Abseits meistens auch weg. Eine Parade vom Torwart zählt aber nicht als absichtlich gespielt."
+    },
+    {
+      "type": "var",
+      "say": "Und was passiert, wenn gepfiffen wird? Dann gibt es einen indirekten Freistoß für die andere Mannschaft, und zwar dort, wo der Spieler ins Spiel eingegriffen hat. Bei engen Szenen schaut heute der Videoschiedsrichter drauf. In vielen Top-Wettbewerben sogar mit halbautomatischer Technik, die Spieler und Ball mit Kameras verfolgt."
+    },
+    {
+      "type": "pitch",
+      "mode": "run",
+      "say": "Und jetzt du! Hier startet der Stürmer erst nach dem Pass hinter die Abwehr. Abseits, oder nicht? Denk kurz nach."
+    },
+    {
+      "type": "outro",
+      "summary": [
+        "Position beim Abspiel",
+        "Arme zählen nicht",
+        "Strafbar nur beim Eingreifen"
+      ],
+      "quiz": "Stürmer startet erst NACH dem Pass: Abseits oder nicht? Schreib's in die Kommentare!",
+      "next": "MORGEN: DIE VORTEILSREGEL",
+      "say": "Also, kurz zusammengefasst: Es zählt die Position beim Abspiel, die Arme zählen nicht, und strafbar ist es nur, wenn du eingreifst. Schreib deine Antwort zum Quiz in die Kommentare! Morgen erkläre ich dir die Vorteilsregel. Folgen nicht vergessen, bis morgen!"
+    }
+  ]
+}
