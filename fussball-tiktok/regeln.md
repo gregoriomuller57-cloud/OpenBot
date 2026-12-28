@@ -10,6 +10,7 @@ Ab Folge 06: „…“ im Skript erzeugt eine hörbare Denkpause; Stimmmodell de
 Ab Folge 07: Satzende gedehnt (letztes Wort langsamer und tiefer), Stimmung je Szene (Einstieg lebhafter, Zusammenfassung ruhiger), kurze Einwürfe („Okay“, „Hä?“) locker und ohne Pause – siehe folge-07-freistoss/tts.py. Online-Stimmen (Microsoft Edge TTS, huggingface) sind aus dieser Umgebung gesperrt.
 Ab Folge 08: weiche Ein-/Ausblendung jedes Sprechstücks (keine Klicks), Lautstärke-Bogen im Satz (Anfang kräftiger, Ende leiser), „Lächeln“ (mehr Höhen) in Einstieg und Abschluss, wärmerer Klang in den Erklärteilen – siehe folge-08-rueckpass/tts.py.
 Ab Folge 09: De-Esser gegen scharfe S-Laute, kurze Zögerer vor betonten Wörtern, natürlichere Satzabstände, leiser Raumklang unter der Stimme – siehe folge-09-einwurf/tts.py und mix.sh.
+Ab Folge 10: zügiger Satzanfang und ruhigeres Satzende, feines Schwanken der Tonhöhe gegen Monotonie, Nahbesprechung (wärmer, weniger Hall) – siehe folge-10-abstoss-ecke/tts.py. Piper per `python3.13 -m pip install piper-tts`.
 
 ## Erledigt
 - ~~Abseits (Regel 11)~~ – Folge 01, 20.11.2026 → folge-01-abseits/
@@ -23,29 +24,30 @@ Ab Folge 09: De-Esser gegen scharfe S-Laute, kurze Zögerer vor betonten Wörter
 - ~~Rückpassregel – wann der Torwart den Ball nicht aufnehmen darf (Regel 12)~~ – Folge 08, 19.12.2026 → folge-08-rueckpass/ (inkl. Neben dem Platz: warum es die Regel seit 1992 gibt, der mitspielende Torwart)
 - ~~Die Vorteilsregel~~ – zusätzlich in einem separaten Lauf am 21.12.2026 (Branch ccr-2f167aaa-s608jd); Abseits auch am 03.12. und 18.12. in separaten Läufen
 - ~~Einwurf – was ein falscher Einwurf ist (Regel 15)~~ – Folge 09, 22.12.2026 → folge-09-einwurf/ (inkl. Neben dem Platz: Liverpools Einwurf-Trainer Thomas Grønnemark)
+- ~~Abstoß und Eckstoß (Regeln 16 und 17)~~ – Folge 10, 28.12.2026 → folge-10-abstoss-ecke/ (inkl. aktuell: Torwart > 8 Sekunden = Ecke seit 2025/26; Neben dem Platz: das „Olympische Tor“ von 1924)
+- Hinweis: Läufe vom 23.–27.12.2026 (Branches upknul, rsehvv, eadx00, a9m59y) haben diese Liste nicht gefunden und Abseits/Vorteil wiederholt – die Liste hier ist maßgeblich.
 
 ## Offen (Reihenfolge = nächste Folgen)
-1. Abstoß und Eckstoß (Regeln 16 und 17)
-2. Nachspielzeit – wie sie berechnet wird (Regel 7)
-3. Auswechslungen – fünf Wechsel, drei Gelegenheiten, Gehirnerschütterungs-Wechsel (Regel 3)
-4. Torlinientechnik – wann ist der Ball wirklich drin? (Regel 10)
-5. Elfmeterschießen – Ablauf und Reihenfolge (Regel 10)
-6. Die Mauer – 9,15 Meter und keine Angreifer in der Mauer (Regel 13)
-7. Schiedsrichtersignale – was die Gesten bedeuten (Regel 5)
-8. Neben dem Platz: Die Coaching-Zone und Karten für Trainer
-9. Neben dem Platz: Transferfenster und Ablösesummen
-10. Neben dem Platz: Financial Fair Play
-11. Neben dem Platz: Die 50+1-Regel im deutschen Fußball
-12. Neben dem Platz: Wie die UEFA-Fünfjahreswertung funktioniert
-13. Die Spielfeld-Maße und Markierungen (Regel 1)
-14. Der Ball – Größe, Gewicht, Druck (Regel 2)
-15. Ausrüstung – Schienbeinschoner, Schmuck, Trikotfarben (Regel 4)
-16. Schiedsrichter-Team – Assistenten, vierter Offizieller (Regel 6)
-17. Anstoß und Schiedsrichterball (Regel 8)
-18. Ball im und aus dem Spiel (Regel 9)
-19. Neben dem Platz: Die Taktik-Formationen (4-4-2, 4-3-3 …)
-20. Neben dem Platz: Leihgeschäfte und Kaufoptionen
-21. Neben dem Platz: Wie der Spielplan einer Liga entsteht
-22. Notbremse – Gelb oder Rot? (DOGSO)
-23. Kapitän und Kapitänsbinde – welche Rechte hat er?
-24. Neben dem Platz: Was macht ein Spielerberater?
+1. Nachspielzeit – wie sie berechnet wird (Regel 7)
+2. Auswechslungen – fünf Wechsel, drei Gelegenheiten, Gehirnerschütterungs-Wechsel (Regel 3)
+3. Torlinientechnik – wann ist der Ball wirklich drin? (Regel 10)
+4. Elfmeterschießen – Ablauf und Reihenfolge (Regel 10)
+5. Die Mauer – 9,15 Meter und keine Angreifer in der Mauer (Regel 13)
+6. Schiedsrichtersignale – was die Gesten bedeuten (Regel 5)
+7. Neben dem Platz: Die Coaching-Zone und Karten für Trainer
+8. Neben dem Platz: Transferfenster und Ablösesummen
+9. Neben dem Platz: Financial Fair Play
+10. Neben dem Platz: Die 50+1-Regel im deutschen Fußball
+11. Neben dem Platz: Wie die UEFA-Fünfjahreswertung funktioniert
+12. Die Spielfeld-Maße und Markierungen (Regel 1)
+13. Der Ball – Größe, Gewicht, Druck (Regel 2)
+14. Ausrüstung – Schienbeinschoner, Schmuck, Trikotfarben (Regel 4)
+15. Schiedsrichter-Team – Assistenten, vierter Offizieller (Regel 6)
+16. Anstoß und Schiedsrichterball (Regel 8)
+17. Ball im und aus dem Spiel (Regel 9)
+18. Neben dem Platz: Die Taktik-Formationen (4-4-2, 4-3-3 …)
+19. Neben dem Platz: Leihgeschäfte und Kaufoptionen
+20. Neben dem Platz: Wie der Spielplan einer Liga entsteht
+21. Notbremse – Gelb oder Rot? (DOGSO)
+22. Kapitän und Kapitänsbinde – welche Rechte hat er?
+23. Neben dem Platz: Was macht ein Spielerberater?
