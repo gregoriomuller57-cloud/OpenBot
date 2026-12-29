@@ -1,0 +1,22 @@
+[
+ {"id":"hook","scene":"hook","title":"ABSEITS","sub":"Endlich verstanden – in 2 Minuten",
+  "text":"Abseits. Das Wort, bei dem auf jeder Grillparty plötzlich alle Experten sind. Und wenn du dann fragst: Ja, wie genau geht das eigentlich? Dann wird's ganz schnell ganz still. Heute ändern wir das. Gib mir zwei Minuten, und du kannst es jedem erklären. Versprochen."},
+ {"id":"grund","scene":"pitch_basic","title":"DIE GRUNDREGEL","sub":"näher am Tor als Ball UND vorletzter Gegner",
+  "text":"Also, ganz in Ruhe. Ein Spieler steht im Abseits, wenn er näher an der gegnerischen Torlinie ist als der Ball, und gleichzeitig näher als der vorletzte Gegenspieler. Der vorletzte, nicht der letzte! Denn der letzte ist meistens der Torwart. Das heißt, du brauchst normalerweise noch einen Feldspieler vor dir. Sonst: Abseits."},
+ {"id":"moment","scene":"pitch_moment","title":"DER MOMENT ZÄHLT","sub":"Entscheidend: wenn der Ball gespielt wird",
+  "text":"Und jetzt kommt der Teil, den die meisten falsch verstehen. Es zählt nur der Moment, in dem dein Mitspieler den Ball spielt. Nicht der Moment, in dem du den Ball annimmst. Stehst du beim Pass noch richtig, und sprintest dann hinter die Abwehr? Alles sauber. Genau so entstehen die schönsten Konter."},
+ {"id":"kein","scene":"list_none","title":"KEIN ABSEITS, WENN …","sub":"",
+  "items":["… du auf gleicher Höhe stehst","… du in der eigenen Hälfte bist","… der Ball hinter dir gespielt wird","… nach Einwurf, Eckstoß oder Abstoß"],
+  "text":"Ein paar Situationen, da gibt's gar kein Abseits. Erstens: Gleiche Höhe ist kein Abseits. Zweitens: In deiner eigenen Hälfte kannst du nie im Abseits stehen. Drittens: Wenn der Ball nach hinten oder quer gespielt wird, also du hinter dem Ball bist, alles gut. Und viertens: Bei Einwurf, Eckstoß und Abstoß gibt es überhaupt kein Abseits."},
+ {"id":"aktiv","scene":"list_active","title":"POSITION ≠ STRAFE","sub":"Gepfiffen wird nur, wenn du eingreifst",
+  "items":["Du spielst den Ball","Du störst einen Gegner – z. B. die Sicht vom Torwart","Du ziehst einen Vorteil, z. B. aus einem Abpraller"],
+  "text":"Ganz wichtig: Nur im Abseits zu stehen ist noch nicht verboten. Gepfiffen wird erst, wenn du aktiv eingreifst. Also wenn du den Ball spielst. Wenn du einen Gegner störst, zum Beispiel dem Torwart die Sicht nimmst. Oder wenn du einen Vorteil daraus ziehst, etwa weil der Ball vom Pfosten genau zu dir springt."},
+ {"id":"koerper","scene":"body","title":"WELCHE KÖRPERTEILE?","sub":"Alles, womit man ein Tor schießen darf",
+  "text":"Und welcher Körperteil zählt? Ganz einfach: Alles, womit du ein Tor erzielen darfst. Kopf, Rumpf, Beine, Füße. Die Arme zählen nicht. Die Grenze ist ungefähr unten an der Achsel. Deshalb gibt's manchmal Abseits wegen einer Schulter oder einer Fußspitze. Ja, das tut weh."},
+ {"id":"technik","scene":"tech","title":"NEBEN DEM PLATZ","sub":"VAR · halbautomatisches Abseits · Fahne unten",
+  "text":"Jetzt mal neben den Platz. In großen Ligen und Turnieren hilft heute die Technik. Kameras unter dem Stadiondach verfolgen viele Punkte am Körper jedes Spielers, und ein Sensor im Ball erkennt den genauen Moment der Ballabgabe. Daraus baut der Computer eine Abseitslinie, und der Videoschiedsrichter prüft das Ganze. Deshalb lässt der Linienrichter die Fahne bei knappen Szenen oft erst mal unten. Lieber weiterspielen lassen und danach korrigieren. Und die Strafe bei Abseits? Ein indirekter Freistoß für den Gegner."},
+ {"id":"fact","scene":"fact","title":"FUN FACT","sub":"Bis 1925 brauchtest du DREI Gegner vor dir",
+  "text":"Kleiner Fun Fact zum Schluss: Bis neunzehnhundertfünfundzwanzig brauchtest du sogar drei Gegenspieler zwischen dir und der Torlinie. Dann wurde es auf zwei geändert, und plötzlich fielen viel mehr Tore. Die Abseitsregel ist also dafür da, dass keiner einfach vor dem Tor parkt und auf den langen Ball wartet."},
+ {"id":"outro","scene":"outro","title":"MORGEN: NEUE REGEL","sub":"Folgen, damit du's nicht verpasst ⚽",
+  "text":"So, jetzt bist du der Abseits-Profi auf der nächsten Grillparty. Morgen gibt's die nächste Regel. Folg mir, damit du sie nicht verpasst. Und schreib mir in die Kommentare: Welche Fußballregel nervt dich am meisten?"}
+]
