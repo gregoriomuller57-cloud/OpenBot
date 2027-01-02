@@ -1,0 +1,27 @@
+# Folge 1 – Abseits (Regel 11). Jede Szene: gesprochener Text (angezeigt),
+# Aussprache-Text für die Stimme (optional), Bildtyp.
+TITLE = "REGEL #1: ABSEITS"
+SCENES = [
+    dict(kind="hook",
+         text="Stell dir vor: Letzte Minute. Dein Team trifft, das ganze Stadion explodiert … und dann hebt der Linienrichter die Fahne. Abseits! Aber was heißt das eigentlich genau? Komm, ich erklär's dir in zwei Minuten. Versprochen: Danach kannst du am Stammtisch mitreden."),
+    dict(kind="basic",
+         text="Also: Regel Nummer elf im Regelbuch. Ein Spieler steht im Abseits, wenn er in der gegnerischen Hälfte näher an der Torlinie ist als der Ball und als der vorletzte Gegenspieler. Vorletzter, nicht letzter! Der Torwart zählt nämlich meistens als letzter Mann mit."),
+    dict(kind="moment",
+         text="Und jetzt kommt der Teil, den viele falsch verstehen: Entscheidend ist der Moment, in dem der Pass gespielt wird. Nicht, wo der Stürmer steht, wenn er den Ball annimmt. Läuft er erst nach dem Pass hinter die Abwehr, ist das völlig okay. Das ist kein Abseits, das ist einfach gutes Timing."),
+    dict(kind="body",
+         text="Gleiche Höhe? Kein Abseits. Und gemessen wird mit allem, womit man ein Tor schießen darf: Kopf, Rumpf und Füße. Arme und Hände zählen nicht. Deshalb siehst du im Fernsehen diese Linien, wo es manchmal nur um ein paar Zentimeter geht. Eine Schulter, eine Fußspitze."),
+    dict(kind="active",
+         text="Aber Achtung: Im Abseits zu stehen ist noch nicht verboten! Strafbar wird es erst, wenn der Spieler aktiv ins Spiel eingreift. Also wenn er den Ball spielt, einem Gegner die Sicht nimmt, oder sich einen Vorteil verschafft. Zum Beispiel, wenn er einen Abpraller vom Pfosten verwertet."),
+    dict(kind="never",
+         text="Und es gibt Situationen, da gibt es nie Abseits: beim Einwurf, beim Abstoß und beim Eckstoß. Und in deiner eigenen Hälfte kannst du auch nicht im Abseits stehen."),
+    dict(kind="penalty",
+         text="Was passiert, wenn gepfiffen wird? Die andere Mannschaft bekommt einen indirekten Freistoß, genau da, wo der Spieler ins Spiel eingegriffen hat. Eine gelbe Karte gibt es dafür übrigens nicht."),
+    dict(kind="tech",
+         text="Und neben dem Platz? Da hilft heute die Technik. In vielen großen Ligen und Turnieren gibt es halbautomatisches Abseits: Kameras verfolgen jeden Spieler, und der Videoassistent hat die Linie fast sofort.",
+         say="Und neben dem Platz? Da hilft heute die Technik. In vielen großen Ligen und Turnieren gibt es halbautomatisches Abseits: Kameras verfolgen jeden Spieler, und der Video-Assistent hat die Linie fast sofort."),
+    dict(kind="wenger",
+         text="Es wird sogar diskutiert, die Regel zu ändern. Nach einer Idee von Arsène Wenger wäre ein Stürmer nur noch im Abseits, wenn er komplett vor dem Verteidiger ist. Das würde wahrscheinlich viel mehr Tore bringen. Was meinst du: gute Idee oder Quatsch?",
+         say="Es wird sogar diskutiert, die Regel zu ändern. Nach einer Idee von Arsän Wenger wäre ein Stürmer nur noch im Abseits, wenn er komplett vor dem Verteidiger ist. Das würde wahrscheinlich viel mehr Tore bringen. Was meinst du: gute Idee, oder Quatsch?"),
+    dict(kind="outro",
+         text="Schreib's in die Kommentare! Und folg mir, denn morgen gibt's die nächste Regel. Bis dann, und pass auf deine Fußspitze auf!"),
+]
